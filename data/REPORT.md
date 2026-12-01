@@ -1,4 +1,4 @@
-# polycopy status — 2026-11-30 23:16 UTC
+# polycopy status — 2026-12-01 12:06 UTC
 
 ## Qualified wallets
 ```
@@ -335,12 +335,12 @@ address                                      label              W   L    wr trad
 ## Copy-simulation P&L
 ```
 == live (watch-mode) fills ==
-s10         fills=277 (closed 244, open 33) invested=$2,770 fees=$0.00 realized=$-248.68 openMTM=$+13.54 total=$-235.14 (-8.5%) win 157/244
-s100        fills=277 (closed 244, open 33) invested=$27,700 fees=$0.00 realized=$-3,228.79 openMTM=$+128.86 total=$-3,099.92 (-11.2%) win 157/244
-perfect100  fills=1463 (closed 1366, open 97) invested=$146,300 fees=$0.00 realized=$+356,242.36 openMTM=$-79.85 total=$+356,162.52 (+243.4%) win 1041/1366
+s10         fills=277 (closed 246, open 31) invested=$2,770 fees=$0.00 realized=$-247.66 openMTM=$+9.41 total=$-238.25 (-8.6%) win 159/246
+s100        fills=277 (closed 246, open 31) invested=$27,700 fees=$0.00 realized=$-3,219.16 openMTM=$+88.17 total=$-3,130.99 (-11.3%) win 159/246
+perfect100  fills=1463 (closed 1368, open 95) invested=$146,300 fees=$0.00 realized=$+356,251.98 openMTM=$-85.70 total=$+356,166.29 (+243.4%) win 1043/1368
 
 == backtest fills ==
-s10         fills=559 (closed 479, open 80) invested=$5,590 fees=$0.00 realized=$+231.31 openMTM=$+21.03 total=$+252.34 (+4.5%) win 361/479
-s100        fills=559 (closed 479, open 80) invested=$55,900 fees=$0.00 realized=$+2,313.10 openMTM=$+210.31 total=$+2,523.40 (+4.5%) win 361/479
-perfect100  fills=3836 (closed 3583, open 253) invested=$383,600 fees=$0.00 realized=$+2,588.58 openMTM=$+1,363.99 total=$+3,952.57 (+1.0%) win 2789/3583
+s10         fills=559 (closed 479, open 80) invested=$5,590 fees=$0.00 realized=$+231.31 openMTM=$+22.76 total=$+254.07 (+4.5%) win 361/479
+s100        fills=559 (closed 479, open 80) invested=$55,900 fees=$0.00 realized=$+2,313.10 openMTM=$+227.62 total=$+2,540.71 (+4.5%) win 361/479
+perfect100  fills=3836 (closed 3585, open 251) invested=$383,600 fees=$0.00 realized=$+3,620.11 openMTM=$+369.94 total=$+3,990.05 (+1.0%) win 2790/3585
 ```
