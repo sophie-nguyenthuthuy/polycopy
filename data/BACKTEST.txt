@@ -1,5 +1,5 @@
 Backtest (entries at trader price +150bps adverse, exits on trader sell/resolution):
 
-s10         fills=559 (closed 481, open 78) invested=$5,590 fees=$0.00 realized=$+232.15 openMTM=$+22.90 total=$+255.05 (+4.6%) win 363/481
-s100        fills=559 (closed 481, open 78) invested=$55,900 fees=$0.00 realized=$+2,321.51 openMTM=$+228.99 total=$+2,550.50 (+4.6%) win 363/481
-perfect100  fills=3836 (closed 3591, open 245) invested=$383,600 fees=$0.00 realized=$+3,544.09 openMTM=$+280.89 total=$+3,824.98 (+1.0%) win 2795/3591
+s10         fills=559 (closed 481, open 78) invested=$5,590 fees=$0.00 realized=$+232.15 openMTM=$+22.33 total=$+254.49 (+4.6%) win 363/481
+s100        fills=559 (closed 481, open 78) invested=$55,900 fees=$0.00 realized=$+2,321.51 openMTM=$+223.34 total=$+2,544.85 (+4.6%) win 363/481
+perfect100  fills=3836 (closed 3592, open 244) invested=$383,600 fees=$0.00 realized=$+3,444.09 openMTM=$+385.54 total=$+3,829.62 (+1.0%) win 2795/3592
