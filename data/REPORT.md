@@ -1,4 +1,4 @@
-# polycopy status — 2026-12-03 13:46 UTC
+# polycopy status — 2026-12-04 08:31 UTC
 
 ## Qualified wallets
 ```
@@ -335,12 +335,12 @@ address                                      label              W   L    wr trad
 ## Copy-simulation P&L
 ```
 == live (watch-mode) fills ==
-s10         fills=277 (closed 246, open 31) invested=$2,770 fees=$0.00 realized=$-247.66 openMTM=$+10.77 total=$-236.89 (-8.6%) win 159/246
-s100        fills=277 (closed 246, open 31) invested=$27,700 fees=$0.00 realized=$-3,219.16 openMTM=$+101.78 total=$-3,117.39 (-11.3%) win 159/246
-perfect100  fills=1463 (closed 1369, open 94) invested=$146,300 fees=$0.00 realized=$+356,151.98 openMTM=$-106.76 total=$+356,045.22 (+243.4%) win 1043/1369
+s10         fills=277 (closed 246, open 31) invested=$2,770 fees=$0.00 realized=$-247.66 openMTM=$+11.18 total=$-236.48 (-8.5%) win 159/246
+s100        fills=277 (closed 246, open 31) invested=$27,700 fees=$0.00 realized=$-3,219.16 openMTM=$+105.96 total=$-3,113.20 (-11.2%) win 159/246
+perfect100  fills=1463 (closed 1370, open 93) invested=$146,300 fees=$0.00 realized=$+356,051.98 openMTM=$-65.54 total=$+355,986.44 (+243.3%) win 1043/1370
 
 == backtest fills ==
-s10         fills=559 (closed 481, open 78) invested=$5,590 fees=$0.00 realized=$+232.15 openMTM=$+23.34 total=$+255.49 (+4.6%) win 363/481
-s100        fills=559 (closed 481, open 78) invested=$55,900 fees=$0.00 realized=$+2,321.51 openMTM=$+233.41 total=$+2,554.92 (+4.6%) win 363/481
-perfect100  fills=3836 (closed 3590, open 246) invested=$383,600 fees=$0.00 realized=$+3,644.09 openMTM=$+404.53 total=$+4,048.62 (+1.1%) win 2795/3590
+s10         fills=559 (closed 481, open 78) invested=$5,590 fees=$0.00 realized=$+232.15 openMTM=$+22.90 total=$+255.05 (+4.6%) win 363/481
+s100        fills=559 (closed 481, open 78) invested=$55,900 fees=$0.00 realized=$+2,321.51 openMTM=$+228.99 total=$+2,550.50 (+4.6%) win 363/481
+perfect100  fills=3836 (closed 3591, open 245) invested=$383,600 fees=$0.00 realized=$+3,544.09 openMTM=$+280.89 total=$+3,824.98 (+1.0%) win 2795/3591
 ```
