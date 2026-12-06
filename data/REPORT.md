@@ -1,4 +1,4 @@
-# polycopy status — 2026-12-06 04:15 UTC
+# polycopy status — 2026-12-06 13:53 UTC
 
 ## Qualified wallets
 ```
@@ -335,12 +335,12 @@ address                                      label              W   L    wr trad
 ## Copy-simulation P&L
 ```
 == live (watch-mode) fills ==
-s10         fills=277 (closed 246, open 31) invested=$2,770 fees=$0.00 realized=$-247.66 openMTM=$+10.85 total=$-236.80 (-8.5%) win 159/246
-s100        fills=277 (closed 246, open 31) invested=$27,700 fees=$0.00 realized=$-3,219.16 openMTM=$+102.59 total=$-3,116.57 (-11.3%) win 159/246
-perfect100  fills=1463 (closed 1372, open 91) invested=$146,300 fees=$0.00 realized=$+355,963.78 openMTM=$-54.46 total=$+355,909.32 (+243.3%) win 1044/1372
+s10         fills=277 (closed 246, open 31) invested=$2,770 fees=$0.00 realized=$-247.66 openMTM=$+11.66 total=$-236.00 (-8.5%) win 159/246
+s100        fills=277 (closed 246, open 31) invested=$27,700 fees=$0.00 realized=$-3,219.16 openMTM=$+110.66 total=$-3,108.50 (-11.2%) win 159/246
+perfect100  fills=1463 (closed 1372, open 91) invested=$146,300 fees=$0.00 realized=$+355,963.78 openMTM=$-57.29 total=$+355,906.49 (+243.3%) win 1044/1372
 
 == backtest fills ==
-s10         fills=559 (closed 481, open 78) invested=$5,590 fees=$0.00 realized=$+232.15 openMTM=$+21.85 total=$+254.00 (+4.5%) win 363/481
-s100        fills=559 (closed 481, open 78) invested=$55,900 fees=$0.00 realized=$+2,321.51 openMTM=$+218.49 total=$+2,540.00 (+4.5%) win 363/481
-perfect100  fills=3836 (closed 3597, open 239) invested=$383,600 fees=$0.00 realized=$+3,265.26 openMTM=$+368.50 total=$+3,633.76 (+0.9%) win 2798/3597
+s10         fills=559 (closed 481, open 78) invested=$5,590 fees=$0.00 realized=$+232.15 openMTM=$+21.77 total=$+253.92 (+4.5%) win 363/481
+s100        fills=559 (closed 481, open 78) invested=$55,900 fees=$0.00 realized=$+2,321.51 openMTM=$+217.68 total=$+2,539.19 (+4.5%) win 363/481
+perfect100  fills=3836 (closed 3597, open 239) invested=$383,600 fees=$0.00 realized=$+3,265.26 openMTM=$+351.34 total=$+3,616.59 (+0.9%) win 2798/3597
 ```
