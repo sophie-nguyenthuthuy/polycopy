@@ -1,4 +1,4 @@
-# polycopy status — 2026-12-21 00:20 UTC
+# polycopy status — 2026-12-21 06:08 UTC
 
 ## Qualified wallets
 ```
@@ -335,12 +335,12 @@ address                                      label              W   L    wr trad
 ## Copy-simulation P&L
 ```
 == live (watch-mode) fills ==
-s10         fills=277 (closed 248, open 29) invested=$2,770 fees=$0.00 realized=$-246.95 openMTM=$+13.41 total=$-233.54 (-8.4%) win 161/248
-s100        fills=277 (closed 248, open 29) invested=$27,700 fees=$0.00 realized=$-3,212.09 openMTM=$+128.10 total=$-3,083.99 (-11.1%) win 161/248
-perfect100  fills=1463 (closed 1385, open 78) invested=$146,300 fees=$0.00 realized=$+355,624.87 openMTM=$+208.13 total=$+355,832.99 (+243.2%) win 1053/1385
+s10         fills=277 (closed 248, open 29) invested=$2,770 fees=$0.00 realized=$-246.95 openMTM=$+13.43 total=$-233.52 (-8.4%) win 161/248
+s100        fills=277 (closed 248, open 29) invested=$27,700 fees=$0.00 realized=$-3,212.09 openMTM=$+128.32 total=$-3,083.77 (-11.1%) win 161/248
+perfect100  fills=1463 (closed 1385, open 78) invested=$146,300 fees=$0.00 realized=$+355,624.87 openMTM=$+209.95 total=$+355,834.82 (+243.2%) win 1053/1385
 
 == backtest fills ==
-s10         fills=559 (closed 483, open 76) invested=$5,590 fees=$0.00 realized=$+233.05 openMTM=$+25.43 total=$+258.49 (+4.6%) win 365/483
-s100        fills=559 (closed 483, open 76) invested=$55,900 fees=$0.00 realized=$+2,330.54 openMTM=$+254.34 total=$+2,584.88 (+4.6%) win 365/483
-perfect100  fills=3836 (closed 3613, open 223) invested=$383,600 fees=$0.00 realized=$+2,998.08 openMTM=$+728.74 total=$+3,726.82 (+1.0%) win 2810/3613
+s10         fills=559 (closed 483, open 76) invested=$5,590 fees=$0.00 realized=$+233.05 openMTM=$+25.44 total=$+258.49 (+4.6%) win 365/483
+s100        fills=559 (closed 483, open 76) invested=$55,900 fees=$0.00 realized=$+2,330.54 openMTM=$+254.40 total=$+2,584.94 (+4.6%) win 365/483
+perfect100  fills=3836 (closed 3613, open 223) invested=$383,600 fees=$0.00 realized=$+2,998.08 openMTM=$+723.63 total=$+3,721.71 (+1.0%) win 2810/3613
 ```
