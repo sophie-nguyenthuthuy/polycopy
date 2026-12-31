@@ -1,4 +1,4 @@
-# polycopy status — 2026-12-31 12:04 UTC
+# polycopy status — 2026-12-31 20:08 UTC
 
 ## Qualified wallets
 ```
@@ -335,12 +335,12 @@ address                                      label              W   L    wr trad
 ## Copy-simulation P&L
 ```
 == live (watch-mode) fills ==
-s10         fills=277 (closed 249, open 28) invested=$2,770 fees=$0.00 realized=$-256.95 openMTM=$+16.73 total=$-240.22 (-8.7%) win 161/249
-s100        fills=277 (closed 249, open 28) invested=$27,700 fees=$0.00 realized=$-3,312.09 openMTM=$+161.28 total=$-3,150.81 (-11.4%) win 161/249
-perfect100  fills=1463 (closed 1387, open 76) invested=$146,300 fees=$0.00 realized=$+355,424.87 openMTM=$+296.75 total=$+355,721.62 (+243.1%) win 1053/1387
+s10         fills=277 (closed 249, open 28) invested=$2,770 fees=$0.00 realized=$-256.95 openMTM=$+17.21 total=$-239.74 (-8.7%) win 161/249
+s100        fills=277 (closed 249, open 28) invested=$27,700 fees=$0.00 realized=$-3,312.09 openMTM=$+166.07 total=$-3,146.02 (-11.4%) win 161/249
+perfect100  fills=1463 (closed 1387, open 76) invested=$146,300 fees=$0.00 realized=$+355,424.87 openMTM=$+303.26 total=$+355,728.12 (+243.1%) win 1053/1387
 
 == backtest fills ==
 s10         fills=559 (closed 484, open 75) invested=$5,590 fees=$0.00 realized=$+223.05 openMTM=$+31.48 total=$+254.53 (+4.6%) win 365/484
-s100        fills=559 (closed 484, open 75) invested=$55,900 fees=$0.00 realized=$+2,230.54 openMTM=$+314.78 total=$+2,545.32 (+4.6%) win 365/484
-perfect100  fills=3836 (closed 3617, open 219) invested=$383,600 fees=$0.00 realized=$+2,840.14 openMTM=$+821.21 total=$+3,661.36 (+1.0%) win 2812/3617
+s100        fills=559 (closed 484, open 75) invested=$55,900 fees=$0.00 realized=$+2,230.54 openMTM=$+314.81 total=$+2,545.35 (+4.6%) win 365/484
+perfect100  fills=3836 (closed 3617, open 219) invested=$383,600 fees=$0.00 realized=$+2,840.14 openMTM=$+832.51 total=$+3,672.65 (+1.0%) win 2812/3617
 ```
