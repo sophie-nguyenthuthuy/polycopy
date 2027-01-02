@@ -1,4 +1,4 @@
-# polycopy status — 2027-01-02 05:55 UTC
+# polycopy status — 2027-01-02 13:25 UTC
 
 ## Qualified wallets
 ```
@@ -335,12 +335,12 @@ address                                      label              W   L    wr trad
 ## Copy-simulation P&L
 ```
 == live (watch-mode) fills ==
-s10         fills=277 (closed 272, open 5) invested=$2,770 fees=$0.00 realized=$-242.61 openMTM=$+4.81 total=$-237.80 (-8.6%) win 184/272
-s100        fills=277 (closed 272, open 5) invested=$27,700 fees=$0.00 realized=$-3,174.83 openMTM=$+48.09 total=$-3,126.74 (-11.3%) win 184/272
-perfect100  fills=1463 (closed 1451, open 12) invested=$146,300 fees=$0.00 realized=$+355,770.78 openMTM=$+4.01 total=$+355,774.79 (+243.2%) win 1116/1451
+s10         fills=277 (closed 272, open 5) invested=$2,770 fees=$0.00 realized=$-242.61 openMTM=$+4.86 total=$-237.75 (-8.6%) win 184/272
+s100        fills=277 (closed 272, open 5) invested=$27,700 fees=$0.00 realized=$-3,174.83 openMTM=$+48.58 total=$-3,126.25 (-11.3%) win 184/272
+perfect100  fills=1463 (closed 1451, open 12) invested=$146,300 fees=$0.00 realized=$+355,770.78 openMTM=$+3.32 total=$+355,774.10 (+243.2%) win 1116/1451
 
 == backtest fills ==
-s10         fills=559 (closed 549, open 10) invested=$5,590 fees=$0.00 realized=$+268.71 openMTM=$-9.73 total=$+258.98 (+4.6%) win 430/549
-s100        fills=559 (closed 549, open 10) invested=$55,900 fees=$0.00 realized=$+2,687.15 openMTM=$-97.33 total=$+2,589.81 (+4.6%) win 430/549
-perfect100  fills=3836 (closed 3773, open 63) invested=$383,600 fees=$0.00 realized=$+3,848.67 openMTM=$-104.58 total=$+3,744.09 (+1.0%) win 2966/3773
+s10         fills=559 (closed 549, open 10) invested=$5,590 fees=$0.00 realized=$+268.71 openMTM=$-9.83 total=$+258.88 (+4.6%) win 430/549
+s100        fills=559 (closed 549, open 10) invested=$55,900 fees=$0.00 realized=$+2,687.15 openMTM=$-98.33 total=$+2,588.82 (+4.6%) win 430/549
+perfect100  fills=3836 (closed 3773, open 63) invested=$383,600 fees=$0.00 realized=$+3,848.67 openMTM=$-120.98 total=$+3,727.69 (+1.0%) win 2966/3773
 ```
